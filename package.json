@@ -4,6 +4,7 @@
   "description": "Zsh syntax checking via zsh -n",
   "version": "1.0.1",
   "publisher": "justfatlard",
+  "icon": "icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
